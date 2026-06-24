@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmácia Verde</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="logo-area">
+      <div class="logo">🌿</div>
+      <div>
+        <h1>Farmácia Verde</h1>
+        <p>Saberes da Amazônia</p>
+      </div>
+    </div>
+
+    <nav>
+      <button class="nav-btn active" data-section="ia">IA</button>
+      <button class="nav-btn" data-section="catalogo">Catálogo</button>
+      <button class="nav-btn" data-section="receitas">Receitas</button>
+      <button class="nav-btn" data-section="curiosidades">Curiosidades</button>
+      <button class="nav-btn" data-section="seguranca">Segurança</button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <p>Projeto escolar</p>
+      <span>Versão teste</span>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <section id="ia" class="section active-section">
+      <div class="hero-card">
+        <span class="tag">Em breve</span>
+        <h2>IA da Farmácia Verde</h2>
+        <p>
+          A inteligência artificial da Farmácia Verde vai ajudar o usuário a encontrar plantas
+          catalogadas de acordo com sintomas comuns, sempre com alertas de segurança.
+        </p>
+
+        <div class="fake-chat">
+          <div class="message user">Estou com tosse. Existe alguma planta catalogada?</div>
+          <div class="message bot">
+            Em breve, a IA poderá consultar o catálogo e sugerir informações educativas,
+            sem substituir orientação médica.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="section">
+      <div class="top-area">
+        <div>
+          <h2>Catálogo de Plantas</h2>
+          <p>Plantas catalogadas com nome científico, uso tradicional, preparo e cuidados.</p>
+        </div>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="amazonia">Amazônia</button>
+        <button class="filter-btn" data-filter="brasil">Brasil <span>em breve</span></button>
+      </div>
+
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Pesquisar planta pelo nome..."
+      >
+
+      <div id="catalogoStatus" class="catalogo-status"></div>
+
+      <div id="plantasContainer" class="cards-grid"></div>
+    </section>
+
+    <section id="receitas" class="section">
+      <div class="top-area">
+        <div>
+          <h2>Receitas Educativas</h2>
+          <p>
+            Aqui ficam formas tradicionais de preparo registradas no catálogo.
+            As receitas são educativas e não substituem orientação profissional.
+          </p>
+        </div>
+      </div>
+
+      <div id="receitasContainer" class="cards-grid"></div>
+    </section>
+
+    <section id="curiosidades" class="section">
+      <div class="top-area">
+        <div>
+          <h2>Curiosidades</h2>
+          <p>Fatos interessantes sobre plantas amazônicas e seus usos culturais.</p>
+        </div>
+      </div>
+
+      <div id="curiosidadesContainer" class="cards-grid"></div>
+    </section>
+
+    <section id="seguranca" class="section">
+      <div class="hero-card warning">
+        <span class="tag">Importante</span>
+        <h2>Uso seguro das plantas</h2>
+        <p>
+          A Farmácia Verde é um projeto educativo. As informações apresentadas mostram usos
+          tradicionais e dados pesquisados em fontes confiáveis, mas não substituem médicos,
+          farmacêuticos ou outros profissionais de saúde.
+        </p>
+
+        <div class="safety-list">
+          <p>⚠️ Não use plantas como substituto de tratamento médico.</p>
+          <p>⚠️ Gestantes, crianças, idosos e pessoas com doenças crônicas precisam de cuidado extra.</p>
+          <p>⚠️ Algumas plantas podem causar alergias, intoxicações ou interagir com remédios.</p>
+          <p>⚠️ Em sintomas graves, procure atendimento médico.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="dados.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
